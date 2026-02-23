@@ -1,177 +1,56 @@
-👋 Hi, I'm Aissat Abderrahmane Kaddour
+# 👋 Hi, I'm Aissat Abderrahmane Kaddour
 
-🎓 PhD Researcher in Network and Security
-📡 Research Focus: Mobile Edge Computing (MEC)
-📊 Specialization: Resource Allocation Optimization
-🖧 Network Systems Engineer
-💻 Software & Web Developer
+### 🎓 PhD Researcher | 📡 Network & Security | 💻 Software Engineer
 
-📍 Mostaganem, Algeria
+I am a PhD Researcher at the **University Abd Hamid Ibn Badis**, specializing in the intersection of mathematical optimization and distributed network systems. With over a decade of freelance development experience and enterprise IT management, I bridge the gap between theoretical research and robust system architecture.
 
-🔬 Academic & Research Profile
+---
 
-I am currently pursuing a PhD in Network and Security at the University Abd Hamid Ibn Badis, following a Master’s degree in Network and Systems from the same institution.
+### 🔬 Research Focus: Mobile Edge Computing (MEC)
+My academic work centers on **Resource Allocation Optimization** within edge-enabled wireless systems.
+* **Optimization:** Convex and non-convex modeling, QoS-constrained frameworks.
+* **Performance:** Analytical modeling and mathematical system abstraction.
+* **Strategy:** Multi-user competition modeling and energy-efficient allocation.
 
-Research Focus
+---
 
-My research is centered on:
+### 🛠 Technical Ecosystem
 
-Resource allocation in Mobile Edge Computing
+| Category | Technologies & Tools |
+| :--- | :--- |
+| **Programming** | `Python`, `C/C++`, `C#.NET`, `Java`, `PHP`, `NodeJS` |
+| **Networking** | `Cisco CCNA`, `VLAN/WAN`, `Active Directory`, `Windows/Linux Server` |
+| **Security** | `Penetration Testing`, `IDS`, `Nmap`, `Wireshark`, `IDA Pro` |
+| **Infrastructure** | `Docker`, `VMware/ESXi`, `Reverse Proxy`, `DMZ/Firewalls` |
+| **Databases** | `PostgreSQL`, `MySQL`, `SQL Server`, `MongoDB` |
 
-Radio and computational resource optimization
+---
 
-Energy-efficient allocation models
+### 🖧 Professional Experience
 
-QoS-constrained optimization frameworks
+* **PhD Researcher** @ University Abd Hamid Ibn Badis
+    * *Focus:* Distributed resource management and performance modeling.
+* **IT Manager** @ AZ Hotel Zephyr (2022 – 2023)
+    * Managed Cisco networking, Windows Server environments, and enterprise security.
+* **Freelance Software Developer** (2012 – Present)
+    * 10+ years of delivering full-lifecycle desktop and web applications.
 
-Distributed resource management in edge-enabled wireless systems
+---
 
-I work primarily with:
+### 📜 Certifications & Strengths
+* **Certifications:** Cisco CCNAv7 (1, 2, & 3).
+* **Core Strengths:** System-level architectural thinking, research-driven analytical mindset, and security-aware configuration.
+* **Languages:** Arabic, English, French.
 
-Convex and non-convex optimization
+---
 
-Analytical performance modeling
+### 🚀 Professional Identity
+> **"Engineering secure networks. Designing scalable systems. Optimizing edge resources."**
+> 
+> I integrate mathematical resource optimization with real-world network infrastructure to build secure, high-performance distributed systems.
 
-Multi-user competition modeling
+### 📫 Connect with me
+* **Email:** [abderrahmanekaddour.aissat@gmail.com](mailto:abderrahmanekaddour.aissat@gmail.com)
+* **Location:** Mostaganem, Algeria 🇩🇿
 
-Mathematical system abstraction
-
-🖧 Professional Experience
-🧑‍💻 Freelance Software Developer (2012 – Present)
-
-Designed and delivered desktop and web applications
-
-Managed full development lifecycle (design → deployment)
-
-Delivered solutions across multiple domains and clients
-
-Hybrid and remote project execution
-
-🏨 IT Manager — AZ Hotel Zephyr, Mostaganem (11/2022 – 04/2023)
-
-Managed Cisco-based networking infrastructure
-
-Administered Windows Server environments
-
-Supervised CCTV, IPTV, and POS systems
-
-Oversaw enterprise IT security and monitoring
-
-🛠 Technical Expertise
-Programming
-
-Desktop & Systems
-
-C, C++, C#.NET
-
-Java
-
-Python
-
-Web
-
-PHP
-
-NodeJS
-
-HTML/CSS
-
-Bootstrap
-
-Networking & Security
-
-Networking
-
-Active Directory
-
-VLAN, WAN, DHCP
-
-Access Points
-
-Network Monitoring
-
-Security
-
-Web Penetration Testing
-
-IDS
-
-Reverse Proxy
-
-DMZ & Firewall configuration
-
-Nmap, Wireshark
-
-IDA Pro, OllyDbg
-
-Operating Systems
-
-Ubuntu, Linux Mint, Ubuntu Server
-
-Windows, Windows Server
-
-Virtualization & Infrastructure
-
-Docker
-
-VMware / ESXi
-
-Databases
-
-MySQL
-
-SQL Server
-
-PostgreSQL
-
-MongoDB
-
-📜 Certifications
-
-Cisco CCNAv7 (1 / 2 / 3)
-
-🧠 Core Strengths
-
-System-level architectural thinking
-
-Multi-language software development
-
-Network infrastructure design
-
-Security-aware system configuration
-
-Independent and client-oriented delivery
-
-Research-driven analytical mindset
-
-🌍 Languages
-
-Arabic
-
-English
-
-French
-
-🚀 Professional Identity
-
-I combine:
-
-Over a decade of real-world development experience
-
-Enterprise-level network engineering practice
-
-Advanced academic research in networked systems
-
-Optimization-focused Mobile Edge Computing research
-
-This integration allows me to bridge:
-
-Mathematical resource optimization ↔ Real-world network infrastructure ↔ Secure distributed systems
-
-📫 Contact
-
-📧 abderrahmanekaddour.aissat@gmail.com
-
-📍 Mostaganem, Algeria
-
-Engineering secure networks. Designing scalable systems. Optimizing edge resources.
+---
